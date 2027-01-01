@@ -1,0 +1,17 @@
+# Local private profiles & outputs
+profile/local/
+output/
+*.docx
+!offline/templates/*.docx
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
